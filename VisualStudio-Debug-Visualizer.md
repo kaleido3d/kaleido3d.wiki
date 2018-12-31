@@ -1,0 +1,1 @@
+When debugging under Visual Studio, you can copy the **Debug Visualizers** under Tools/VsVisualizers to C:/Users/YourUserName/Documents/Visual Studio */Visualizers to visualize the variable of the class which was part of **KTL** (kaleido3d template library).

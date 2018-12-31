@@ -1,0 +1,1 @@
+XBuild is a `squirrel-lang` based and distributed build system which is designed for cross-platform and cross-compiler project compilation.
